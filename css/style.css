@@ -299,3 +299,61 @@ header nav a:hover {
 .product-info a:hover {
     background-color: var(--secondary-color);
 }
+
+/* Footer*/
+
+/* Footer Main Section */
+footer {
+    background-color: var(--surface-color);
+    border-top: 1px solid var(--border-color);
+    padding: 50px 0 20px;
+    margin-top: 50px;
+}
+
+/* Footer Content Layout */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+/* Footer Headings */
+.footer-content h3 {
+    color: var(--primary-color);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Footer Paragraphs */
+.footer-content p {
+    color: var(--muted-color);
+    margin-bottom: 10px;
+}
+
+/* Footer Links List */
+.footer-content ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Footer Links */
+.footer-content a {
+    color: var(--muted-color);
+    transition: color 0.3s ease;
+}
+
+/* Footer Links Hover Effect */
+.footer-content a:hover {
+    color: var(--primary-color);
+}
+
+/* Footer Bottom Section */
+.footer-bottom {
+    border-top: 1px solid var(--border-color);
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+    color: var(--muted-color);
+    font-size: 14px;
+}

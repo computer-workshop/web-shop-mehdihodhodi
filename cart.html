@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>سبد خرید  RLS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                RLS
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="products.html">محصولات</a></li>
+                    <li><a href="cart.html" aria-current="page">سبد خرید</a></li>
+                    <li><a href="orders.html">سفارش های من</a></li>
+                </ul>
+            </nav>
+
+            <a href="cart.html" class="cart-icon">
+                <span aria-hidden="true">🛒</span>
+                <span id="cart-count">2</span>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+
+            <h1>سبد خرید شما</h1>
+            <!-- Cart Items -->
+<div class="cart-items">
+
+    <!-- Cart Item 1 -->
+    <div class="cart-item">
+
+        <img src="images/book-1.png" alt="جلد کتاب ملت عشق">
+
+        <div class="cart-item-info">
+            <h3>ملت عشق</h3>
+            <p>نویسنده: الیف شافاک</p>
+            <span>۳۵۰,۰۰۰ تومان</span>
+        </div>
+
+        <div class="cart-item-quantity">
+            <label for="quantity-1">تعداد:</label>
+            <input type="number" id="quantity-1" value="1" min="1">
+        </div>
+
+        <p class="cart-item-price">۳۵۰,۰۰۰ تومان</p>
+
+    </div>
+
+
+    <!-- Cart Item 2 -->
+    <div class="cart-item">
+
+        <img src="images/book-2.jpg" alt="جلد کتاب شازده کوچولو">
+
+        <div class="cart-item-info">
+            <h3>شازده کوچولو</h3>
+            <p>نویسنده: آنتوان دو سنت‌اگزوپری</p>
+            <span>۱۸۰,۰۰۰ تومان</span>
+        </div>
+
+        <div class="cart-item-quantity">
+            <label for="quantity-2">تعداد:</label>
+            <input type="number" id="quantity-2" value="1" min="1">
+        </div>
+
+        <p class="cart-item-price">۱۸۰,۰۰۰ تومان</p>
+
+    </div>
+
+</div>
+    <!-- Cart Summary -->
+<div class="cart-summary">
+
+    <h2>خلاصه سفارش</h2>
+
+    <div class="summary-row">
+        <span>تعداد محصولات:</span>
+        <span>۲ عدد</span>
+    </div>
+
+    <div class="summary-row">
+        <span>مبلغ کل:</span>
+        <span>۵۳۰,۰۰۰ تومان</span>
+    </div>
+
+    <div class="summary-row">
+        <span>هزینه ارسال:</span>
+        <span>رایگان</span>
+    </div>
+
+    <div class="summary-total">
+        <span>مبلغ قابل پرداخت:</span>
+        <strong>۵۳۰,۰۰۰ تومان</strong>
+    </div>
+
+    <a href="payment.html" class="checkout-button">
+        ادامه فرایند خرید
+    </a>
+
+</div>
+
+        </div>
+    </section>
+
+</body>
+</html>

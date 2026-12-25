@@ -594,3 +594,132 @@ footer {
 .product-specifications td {
     color: var(--text-color);
 }
+
+    /* ==============================
+   Cart Page
+============================== */
+
+.cart-section {
+    padding: 60px 0;
+}
+
+.cart-section h1 {
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+/* Cart Items */
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 100px 1fr auto auto;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.cart-item img {
+    width: 100px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cart-item-info h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.cart-item-info p {
+    color: var(--muted-color);
+    font-size: 14px;
+}
+
+.cart-item-info span {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--primary-color);
+    font-weight: bold;
+} 
+/* Cart Quantity */
+.cart-item-quantity {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cart-item-quantity input {
+    width: 65px;
+    padding: 8px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+/* Cart Item Price */
+.cart-item-price {
+    color: var(--primary-color);
+    font-weight: bold;
+    white-space: nowrap;
+} 
+
+/* Cart Summary */
+.cart-summary {
+    max-width: 450px;
+    margin-right: auto;
+    margin-top: 35px;
+    padding: 25px;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.cart-summary h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* Summary Rows */
+.summary-row,
+.summary-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+/* Summary Total */
+.summary-total {
+    padding-top: 15px;
+    border-top: 1px solid var(--border-color);
+    font-size: 17px;
+}
+
+.summary-total strong {
+    color: var(--primary-color);
+}
+
+/* Checkout Button */
+.checkout-button {
+    display: block;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.checkout-button:hover {
+    background-color: var(--secondary-color);
+}

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محصولات RLS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+      <header>
+    <div class="container">
+
+        <!--logo-->
+
+        <a href="index.html" class="logo">
+            RLS
+        </a>
+
+        <!--navigation bar-->
+
+        <nav>
+            <ul>
+                <li><a href="index.html">خانه</a></li>
+
+                <li><a href="products.html" aria-current="page">محصولات</a></li>
+
+                <li><a href="cart.html">سبد خرید</a></li>
+
+                <li><a href="orders.html">سفارش های من</a></li>
+
+            </ul>
+
+        </nav>
+
+        <!--cart icon-->
+
+        <a href="cart.html" class="cart-icon">
+            <span aria-hidden="true">🛒</span>
+            <span id="cart-count">0</span>
+        </a>
+
+
+    </div>
+    </header>
+
+    <!-- breadcrumb -->
+<section class="breadcrumb">
+    <div class="container">
+        <p>
+            <a href="index.html">خانه</a>
+            <span> / </span>
+            <span>محصولات</span>
+        </p>
+    </div>
+</section>
+<!-- products filter section -->
+<section class="products-filter">
+    <div class="container">
+
+        <h1>فروشگاه کتاب RLS</h1>
+        <p>کتاب مورد علاقه‌ات رو از بین مجموعه ما پیدا کن.</p>
+
+        <!-- search form -->
+        <form action="#" method="get" class="search-form">
+
+            <input
+                type="text"
+                name="search"
+                placeholder="نام کتاب مورد نظر را وارد کنید..."
+                aria-label="جست‌وجوی کتاب"
+            >
+
+            <button type="submit">جست‌وجو</button>
+
+        </form>
+
+        <!-- category filters -->
+        <div class="filter-buttons">
+
+            <button type="button" class="active">همه کتاب‌ها</button>
+
+            <button type="button">رمان</button>
+
+            <button type="button">شعر و ادبیات</button>
+
+            <button type="button">کتاب دانشگاهی</button>
+
+        </div>
+
+    </div>
+</section>
+
+    <!-- products section -->
+<section class="products">
+    <div class="container">
+
+        <h2>همه کتاب‌ها</h2>
+
+        <div class="product-grid">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="images/book-1.png" alt="جلد کتاب ملت عشق">
+                <div class="product-info">
+                    <h3>ملت عشق</h3>
+                    <p>نویسنده: الیف شافاک</p>
+                    <span class="new-price">۳۵۰,۰۰۰ تومان</span>
+                    <a href="product.html">مشاهده جزئیات</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="images/book-2.jpg" alt="جلد کتاب شازده کوچولو">
+                <div class="product-info">
+                    <h3>شازده کوچولو</h3>
+                    <p>نویسنده: آنتوان دوسنت اگزوپری</p>
+                    <span class="new-price">۱۸۰,۰۰۰ تومان</span>
+                    <a href="product.html">مشاهده جزئیات</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="images/book-3.jpg" alt="جلد کتاب بیگانه">
+                <div class="product-info">
+                    <h3>بیگانه</h3>
+                    <p>نویسنده: آلبر کامو</p>
+                    <span class="new-price">۲۲۰,۰۰۰ تومان</span>
+                    <a href="product.html">مشاهده جزئیات</a>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <img src="images/book-4.jpg" alt="جلد دیوان حافظ">
+                <div class="product-info">
+                    <h3>دیوان حافظ</h3>
+                    <p>نویسنده: حافظ</p>
+                    <span class="new-price">۲۸۰,۰۰۰ تومان</span>
+                    <a href="product.html">مشاهده جزئیات</a>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <img src="images/book-5.jpg" alt="جلد کتاب صد سال تنهایی">
+                <div class="product-info">
+                    <h3>صد سال تنهایی</h3>
+                    <p>نویسنده: گابریل گارسیا مارکز</p>
+                    <span class="new-price">۴۲۰,۰۰۰ تومان</span>
+                    <a href="product.html">مشاهده جزئیات</a>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <img src="images/book-6.png" alt="جلد کتاب شاهنامه">
+                <div class="product-info">
+                    <h3>شاهنامه</h3>
+                    <p>نویسنده: فردوسی</p>
+                    <span class="new-price">۵۰۰,۰۰۰ تومان</span>
+                    <a href="product.html">مشاهده جزئیات</a>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card">
+                <img src="images/book-7.jpg" alt="جلد کتاب مبانی برنامه‌نویسی">
+                <div class="product-info">
+                    <h3>مبانی برنامه‌نویسی</h3>
+                    <p>نویسنده: گروه نویسندگان</p>
+                    <span class="new-price">۳۸۰,۰۰۰ تومان</span>
+                    <a href="product.html">مشاهده جزئیات</a>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card">
+                <img src="images/book-8.webp" alt="جلد کتاب جنایت و مکافات">
+                <div class="product-info">
+                    <h3>جنایت و مکافات</h3>
+                    <p>نویسنده: فئودور داستایفسکی</p>
+                    <span class="new-price">۴۵۰,۰۰۰ تومان</span>
+                    <a href="product.html">مشاهده جزئیات</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!--footer-->
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <h2>PLS</h2>
+                <p>
+                    RLS، همراه تو در مسیر کشف داستان‌ها،
+                    یادگیری و دنیای بی‌پایان کتاب‌ها.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>دسترسی سریع</h3>
+                <ul>
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="products.html">محصولات</a></li>
+                    <li><a href="cart.html">سبد خرید</a></li>
+                    <li><a href="orders.html">سفارش‌های من</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>اطلاعات سازنده</h3>
+                <p>نام و نام خانوادگی: [مهدی هدهدی]</p>
+                <p>شماره دانشجویی: [405522292]</p>
+
+                <a
+                    href="https://github.com/computer-workshop/web-shop-mehdihodhodi"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    مشاهده پروژه در GitHub
+                </a>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            تمامی حقوق این وب‌سایت متعلق به RLS است.
+        </p>
+
+    </div>
+</footer>
+
+
+
+
+</body>
+</html>

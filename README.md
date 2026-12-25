@@ -52,4 +52,18 @@ The website provides a simple and user-friendly interface for browsing books, vi
 
 ## Project Repository
 
-GitHub: https://github.com/computer-workshop/web-shop-mehdihodhodi
+GitHub: https://github.com/computer-workshop/web-shop-mehdihodhodi 
+## AI Usage
+
+AI tools were used during the development of this project to support the learning and development process.
+
+The assistance included:
+
+- Explaining HTML and CSS concepts and website structure.
+- Providing suggestions for page layout and code organization.
+- Helping identify and fix coding issues.
+- Assisting with Git commands and project workflow.
+
+All suggested code and changes were reviewed, tested, and adapted by the developer before being added to the project.
+
+AI was used as a development assistant, while the developer remained responsible for the final implementation and testing.

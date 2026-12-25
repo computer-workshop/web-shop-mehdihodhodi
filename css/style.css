@@ -357,3 +357,112 @@ footer {
     color: var(--muted-color);
     font-size: 14px;
 }
+
+/* ==============================
+   Products Page
+============================== */
+
+/* Breadcrumb */
+.breadcrumb {
+    padding: 20px 0;
+    background-color: var(--surface-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.breadcrumb p {
+    color: var(--muted-color);
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+.breadcrumb a:hover {
+    color: var(--white-color);
+}
+
+/* Products Filter Section */
+.products-filter {
+    padding: 50px 0 30px;
+}
+
+.products-filter h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.products-filter p {
+    color: var(--muted-color);
+    margin-bottom: 25px;
+}
+
+/* Search Form */
+.search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-form input {
+    flex: 1;
+    padding: 12px 15px;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-color);
+    outline: none;
+}
+
+.search-form input:focus {
+    border-color: var(--primary-color);
+}
+
+.search-form button {
+    padding: 12px 25px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-form button:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Category Filter Buttons */
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.filter-buttons button {
+    padding: 9px 20px;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-buttons button:hover,
+.filter-buttons button.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* Products Section */
+.products {
+    padding: 30px 0 70px;
+}
+
+.products h2 {
+    font-size: 26px;
+    margin-bottom: 30px;
+}

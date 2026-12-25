@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>سفارش‌های من  RLS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+
+            <a href="index.html" class="logo">RLS</a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="products.html">محصولات</a></li>
+                    <li><a href="cart.html">سبد خرید</a></li>
+                    <li><a href="orders.html">سفارش‌های من</a></li>
+                </ul>
+            </nav>
+
+            <a href="cart.html" class="cart-icon">
+                <span aria-hidden="true">🛒</span>
+                <span id="cart-count">2</span>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- Orders Section -->
+    <section class="orders-section">
+        <div class="container">
+
+            <h1>سفارش‌های من</h1>
+
+            <!-- Orders Table -->
+            <div class="orders-table-wrapper">
+                <table class="orders-table">
+
+                    <thead>
+                        <tr>
+                            <th>شماره سفارش</th>
+                            <th>تاریخ</th>
+                            <th>محصول</th>
+                            <th>مبلغ</th>
+                            <th>وضعیت</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1001</td>
+                            <td>۱۴۰۵/۰۹/۲۰</td>
+                            <td>ملت عشق</td>
+                            <td>۳۵۰,۰۰۰ تومان</td>
+                            <td>تحویل شده</td>
+                        </tr>
+
+                        <tr>
+                            <td>1002</td>
+                            <td>۱۴۰۵/۰۹/۲۵</td>
+                            <td>شازده کوچولو</td>
+                            <td>۱۸۰,۰۰۰ تومان</td>
+                            <td>در حال ارسال</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
+            <!-- Empty Orders Message -->
+            <div class="orders-empty">
+                <h2>هنوز سفارشی ثبت نکرده‌اید.</h2>
+                <a href="products.html">مشاهده کتاب‌ها</a>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
